@@ -73,4 +73,4 @@ make ci
 
 ## Если git push завершился HTTP 400
 
-[Диагностика и проверка отправки](docs/git-push.md). `make git-check-push` сравнивает локальный HEAD с реальной веткой origin и ничего не отправляет. При необходимости повторите отправку разово через `git -c http.version=HTTP/1.1 push origin main`, затем проверьте SHA.
+Команды проверки отправки описаны в [Makefile](Makefile). `make git-check-push` сравнивает локальный HEAD с реальной веткой origin и ничего не отправляет. При необходимости повторите отправку разово через `git -c http.version=HTTP/1.1 push origin main`, затем проверьте SHA.
